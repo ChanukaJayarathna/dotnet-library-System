@@ -1,0 +1,13 @@
+/workspaces/dotnet-library-System/src/Library.Data/bin/Debug/net7.0/Library.Data.deps.json
+/workspaces/dotnet-library-System/src/Library.Data/bin/Debug/net7.0/Library.Data.dll
+/workspaces/dotnet-library-System/src/Library.Data/bin/Debug/net7.0/Library.Data.pdb
+/workspaces/dotnet-library-System/src/Library.Data/obj/Debug/net7.0/Library.Data.csproj.AssemblyReference.cache
+/workspaces/dotnet-library-System/src/Library.Data/obj/Debug/net7.0/Library.Data.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/dotnet-library-System/src/Library.Data/obj/Debug/net7.0/Library.Data.AssemblyInfoInputs.cache
+/workspaces/dotnet-library-System/src/Library.Data/obj/Debug/net7.0/Library.Data.AssemblyInfo.cs
+/workspaces/dotnet-library-System/src/Library.Data/obj/Debug/net7.0/Library.Data.csproj.CoreCompileInputs.cache
+/workspaces/dotnet-library-System/src/Library.Data/obj/Debug/net7.0/Library.Data.sourcelink.json
+/workspaces/dotnet-library-System/src/Library.Data/obj/Debug/net7.0/Library.Data.dll
+/workspaces/dotnet-library-System/src/Library.Data/obj/Debug/net7.0/refint/Library.Data.dll
+/workspaces/dotnet-library-System/src/Library.Data/obj/Debug/net7.0/Library.Data.pdb
+/workspaces/dotnet-library-System/src/Library.Data/obj/Debug/net7.0/ref/Library.Data.dll

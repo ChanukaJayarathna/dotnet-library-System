@@ -1,0 +1,16 @@
+/workspaces/dotnet-library-System/src/Library.Business/bin/Debug/net7.0/Library.Business.deps.json
+/workspaces/dotnet-library-System/src/Library.Business/bin/Debug/net7.0/Library.Business.dll
+/workspaces/dotnet-library-System/src/Library.Business/bin/Debug/net7.0/Library.Business.pdb
+/workspaces/dotnet-library-System/src/Library.Business/bin/Debug/net7.0/Library.Data.dll
+/workspaces/dotnet-library-System/src/Library.Business/bin/Debug/net7.0/Library.Data.pdb
+/workspaces/dotnet-library-System/src/Library.Business/obj/Debug/net7.0/Library.Business.csproj.AssemblyReference.cache
+/workspaces/dotnet-library-System/src/Library.Business/obj/Debug/net7.0/Library.Business.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/dotnet-library-System/src/Library.Business/obj/Debug/net7.0/Library.Business.AssemblyInfoInputs.cache
+/workspaces/dotnet-library-System/src/Library.Business/obj/Debug/net7.0/Library.Business.AssemblyInfo.cs
+/workspaces/dotnet-library-System/src/Library.Business/obj/Debug/net7.0/Library.Business.csproj.CoreCompileInputs.cache
+/workspaces/dotnet-library-System/src/Library.Business/obj/Debug/net7.0/Library.Business.sourcelink.json
+/workspaces/dotnet-library-System/src/Library.Business/obj/Debug/net7.0/Library..A25BF0A9.Up2Date
+/workspaces/dotnet-library-System/src/Library.Business/obj/Debug/net7.0/Library.Business.dll
+/workspaces/dotnet-library-System/src/Library.Business/obj/Debug/net7.0/refint/Library.Business.dll
+/workspaces/dotnet-library-System/src/Library.Business/obj/Debug/net7.0/Library.Business.pdb
+/workspaces/dotnet-library-System/src/Library.Business/obj/Debug/net7.0/ref/Library.Business.dll
